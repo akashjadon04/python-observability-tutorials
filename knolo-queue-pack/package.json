@@ -1,0 +1,17 @@
+{
+  "name": "queue-recovery-knowledge-pack",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test examples/decisions.test.mjs && node verify.mjs && node verify-artifacts.mjs",
+    "build": "node verify.mjs --write",
+    "pretest": "node restore-image.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.13",
+    "@knolo/mcp": "0.2.6"
+  }
+}
